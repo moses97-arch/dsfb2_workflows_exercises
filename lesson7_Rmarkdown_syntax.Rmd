@@ -1,0 +1,61 @@
+---
+output: 
+  bookdown::html_document2:
+    css: "my-style-sheet.css"
+---
+
+## Exercise 7.1 {#label1}
+```{r exercise-7.1}
+library(tidyverse)
+library(forcats)
+library(RColorBrewer)
+
+# Using median
+plot1 <- mpg %>%
+  mutate(class = fct_reorder(class, hwy, .fun='median')) %>%
+  ggplot( aes(x=reorder(class, hwy), y=hwy, fill=class)) + 
+  geom_boxplot() +
+  xlab("class") +
+  theme(legend.position="none") +
+  xlab("")
+
+# Color blind option
+display.brewer.all(colorblindFriendly = TRUE)
+plot1 <- plot1 + scale_fill_brewer(palette = "Purples")
+ggsave(here::here(
+  "img",
+  "lesson7_boxplot_colourblind.png"
+), plot1, )
+```
+
+## Exercise 7.2
+<mark> Exercise 7.2 not completed yet. </mark>
+Rendering three favourite tv shows using different techniques
+
+**Code chunk**
+```{r exercise-7.2-image1, out.width=200, out.height=200, fig.align='left', fig.cap="Andor"}
+knitr::include_graphics(here::here("img",
+                                   "lesson7_image1.jpg"))
+```
+**Markdown syntax**
+
+![Breaking bad](./img/lesson7_image2.jpg){width=200px height=200}
+
+**HTML**
+<figure>
+<img src="./img/lesson7_image3.jpg" width=200 height=200>
+<figcaption> Severance </figcaption> 
+</figure>
+
+## Exericse 7.3
+<mark> This can only be completed after 7.2 </mark>
+
+```{r cars-plot, fig.cap="The cars data.", echo=FALSE}
+par(mar = c(4, 4, .2, .1))
+plot(cars)  # a scatterplot
+```
+
+## Exercise 7.4
+Imported [Multidimensional Protein-Based Antimicrobial Materials](https://pubmed.ncbi.nlm.nih.gov/43019506/) into zotero and got the metadata like item type, title, authors, plubication, date, pages, pmid, issn, short title, language, library catalog, date added and date modified
+
+Importing my own markdown file of lesson4 as pdf I get item type, title, author, language, date added and date modified
