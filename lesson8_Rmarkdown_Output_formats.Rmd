@@ -1,0 +1,28 @@
+# Lesson 8
+
+## Exercise 8.1
+See exercise8_1.Rmd, exercise8_1.html, exercise8_1.docx, exercise8_1.pdf
+
+## Exercise 8.2
+See exercise8_1.Rmd
+
+## Exercise 8.3
+See exercise8_3.Rmd
+
+## Exercise 8.4
+```{r exercise8_4}
+library(leaflet)
+library(tidyverse)
+
+rabbit_locations <- tibble( rabbitnr = c(1:5),
+                            lat  = c(52.0852,52.0832,52.08247,52.0834,52.08309),
+                            long = c(5.171109,5.171248,5.171248,5.176055,5.17268) )
+
+rabbit_icon <- makeIcon(
+  iconUrl = "https://cdn-icons-png.flaticon.com/512/7441/7441511.png",
+   iconWidth = 38, iconHeight = 40
+)
+
+leaflet(data = rabbit_locations) %>% addTiles() %>% 
+  addMarkers(~long, ~lat, popup = ~as.character(rabbitnr), label = ~as.character(rabbitnr), icon = rabbit_icon)
+```

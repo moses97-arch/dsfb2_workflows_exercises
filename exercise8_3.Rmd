@@ -1,0 +1,8 @@
+---
+title: "Exercise 8.3"
+output:
+  word_document:
+    reference_docx: word-styles-reference-01.docx
+---
+
+My report starts here
