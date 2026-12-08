@@ -2,6 +2,7 @@
 output: 
   bookdown::html_document2:
     css: "my-style-sheet.css"
+bibliography: references2.bib
 ---
 
 ## Exercise 7.1 {#label1}
@@ -59,3 +60,16 @@ plot(cars)  # a scatterplot
 Imported [Multidimensional Protein-Based Antimicrobial Materials](https://pubmed.ncbi.nlm.nih.gov/43019506/) into zotero and got the metadata like item type, title, authors, plubication, date, pages, pmid, issn, short title, language, library catalog, date added and date modified
 
 Importing my own markdown file of lesson4 as pdf I get item type, title, author, language, date added and date modified
+
+## Exercise 7.5
+The article [@huMultidimensionalProteinBasedAntimicrobial2026; -@Lesson7RMarkdown] mentions something about this
+
+## References
+
+<div id="refs"> </div>
+
+# Appendix
+
+@huMultidimensionalProteinBasedAntimicrobial2026
+@lahaiLesson4Reproducible
+@Lesson7RMarkdown

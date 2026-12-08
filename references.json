@@ -1,0 +1,322 @@
+{
+  "config": {
+    "id": "36a3b0b5-bad0-4a04-b79b-441c7cef77db",
+    "label": "BetterBibTeX JSON",
+    "preferences": {
+      "ascii": "",
+      "asciiBibLaTeX": false,
+      "asciiBibTeX": true,
+      "autoExport": "immediate",
+      "autoExportDelay": 5,
+      "autoExportIdleWait": 10,
+      "autoExportPathReplaceDiacritics": false,
+      "autoExportPathReplaceDirSep": "-",
+      "autoExportPathReplaceSpace": " ",
+      "automaticTags": true,
+      "auxImport": false,
+      "baseAttachmentPath": "",
+      "biblatexExtendedDateFormat": true,
+      "biblatexExtendedNameFormat": true,
+      "biblatexExtractEprint": true,
+      "biblatexUsePrefix": true,
+      "bibtexEditionOrdinal": false,
+      "bibtexParticleNoOp": false,
+      "bibtexURL": "off",
+      "cache": true,
+      "cacheDelete": false,
+      "cacheTouch": "fill",
+      "charmap": "",
+      "chinese": false,
+      "chineseSplitName": true,
+      "citeCommand": "cite",
+      "citekeyCaseInsensitive": true,
+      "citekeyFold": true,
+      "citekeyFormat": "auth.lower + shorttitle(3, 3) + year",
+      "citekeyUnsafeChars": "\\\"#%'(),={}~",
+      "csquotes": "",
+      "DOIandURL": "both",
+      "exportBibTeXStrings": "off",
+      "exportBraceProtection": true,
+      "exportCaseProtection": "",
+      "exportSort": "citekey",
+      "exportTitlecase": "",
+      "extraFieldAsNote": false,
+      "extraMergeCitekeys": false,
+      "extraMergeCSL": false,
+      "extraMergeTeX": false,
+      "fillKeyAfter": 1,
+      "git": "config",
+      "import": true,
+      "importBibTeXStrings": true,
+      "importCaseProtection": "as-needed",
+      "importCitationKey": true,
+      "importDetectURLs": true,
+      "importExtra": true,
+      "importJabRefAbbreviations": true,
+      "importJabRefStrings": true,
+      "importNoteToExtra": "",
+      "importPlaceEvent": "inproceedings,conference,presentation,talk",
+      "importSentenceCase": "on+guess",
+      "importSentenceCaseQuoted": true,
+      "importUnknownTexCommand": "ignore",
+      "itemObserverDelay": 5,
+      "jabrefFormat": 0,
+      "japanese": false,
+      "journalAbbreviation": "abbrev",
+      "keyScope": "library",
+      "language": "langid",
+      "mapMath": "",
+      "mapText": "",
+      "packages": "",
+      "parseParticles": true,
+      "patchDates": "dateadded=dateAdded, date-added=dateAdded, datemodified=dateModified, date-modified=dateModified",
+      "postscript": "",
+      "postscriptOverride": "",
+      "preferencesOverride": "",
+      "profileRuntime": "no",
+      "profileStartup": false,
+      "qualityReport": false,
+      "quickCopyEta": "",
+      "quickCopyMode": "latex",
+      "quickCopyOrgMode": "zotero",
+      "quickCopyPandocBrackets": false,
+      "quickCopySelectLink": "zotero",
+      "rawImports": false,
+      "rawLaTag": "#LaTeX",
+      "relativeFilePaths": false,
+      "remigrate": false,
+      "resetKeyOnChange": false,
+      "separatorList": "and",
+      "separatorNames": "and",
+      "skipFields": "",
+      "skipWords": "a,ab,aboard,about,above,across,after,against,al,along,amid,among,an,and,anti,around,as,at,before,behind,below,beneath,beside,besides,between,beyond,but,by,d,da,das,de,del,dell,dello,dei,degli,della,dell,delle,dem,den,der,des,despite,die,do,down,du,during,ein,eine,einem,einen,einer,eines,el,en,et,except,for,from,gli,i,il,in,inside,into,is,l,la,las,le,les,like,lo,los,near,nor,of,off,on,onto,or,over,past,per,plus,round,save,since,so,some,sur,than,the,through,to,toward,towards,un,una,unas,under,underneath,une,unlike,uno,unos,until,up,upon,versus,via,von,while,with,within,without,yet,zu,zum",
+      "strings": "",
+      "stringsOverride": "",
+      "verbatimFields": "url,doi,file,pdf,ids,eprint,verb?,groups,citeulike-linkout-*,bdsk-url-*, keywords",
+      "warnBulkModify": 10,
+      "warnTitleCased": false
+    },
+    "options": {
+      "Items": true,
+      "Normalize": false,
+      "Preferences": true,
+      "YAML": false,
+      "exportFileData": false,
+      "exportNotes": true,
+      "keepUpdated": false,
+      "worker": true,
+      "exportDir": "C:\\Users\\Lahai\\Downloads",
+      "exportPath": "C:\\Users\\Lahai\\Downloads\\references.json"
+    }
+  },
+  "version": {
+    "zotero": "10.0.10",
+    "bbt": "9.0.77"
+  },
+  "collections": {
+    "5GVHE5CZ": {
+      "key": "5GVHE5CZ",
+      "parent": "",
+      "name": "Projecticum",
+      "collections": [],
+      "items": []
+    },
+    "E3YMWRNZ": {
+      "key": "E3YMWRNZ",
+      "parent": "",
+      "name": "Workflows",
+      "collections": [],
+      "items": [
+        1,
+        3,
+        4
+      ]
+    }
+  },
+  "items": [
+    {
+      "key": "BKQFDUSY",
+      "version": 0,
+      "itemType": "journalArticle",
+      "title": "Multidimensional Protein-Based Antimicrobial Materials: Construction, Mechanisms, and Applications",
+      "abstractNote": "Bacterial contamination and associated infections remain persistent threats to global public health. Proteins, as renewable biomacromolecules with diverse functional groups, programmable hierarchical structures, and favorable biocompatibility, have emerged as versatile building blocks for antimicrobial materials. Through self-assembly, amyloid-like aggregation, interfacial engineering, and chemical or physical functionalization, proteins can be constructed into zero-dimensional (0D) micro/nanoparticles, one-dimensional (1D) fibers, two-dimensional (2D) films and coatings, and three-dimensional (3D) hydrogels, aerogels, and sponge scaffolds. Dimensional architecture extends beyond morphological classification: it governs active-site exposure, interfacial contact, mass transport, mechanical properties, and antimicrobial-agent retention and release, thereby determining bactericidal activity, resistance to bacterial adhesion, and antibiofilm performance. Nevertheless, the relationships connecting dimensional construction, interfacial structure, antimicrobial mechanism, and application-specific performance remain fragmented. This review therefore adopts dimensionality as the central framework for critically examining the structural design, assembly, and functionalization of protein-based antimicrobial materials across 0D-3D architectures. Particular emphasis is placed on how dimensional features regulate the antimicrobial mechanisms involving membrane disruption, cell-wall hydrolysis, reactive oxygen species generation, physical bacterial trapping, controlled antimicrobial release, and resistance to bacterial adhesion. Recent advances in the applications of these antimicrobial materials, categorized by their dimensional architectures, are further evaluated across biomedicine, food preservation, functional textiles, and agriculture in relation to their operating environments and functional requirements. Finally, challenges concerning mechanistic validation, long-term stability, scalable manufacturing, biological safety, and application-specific evaluation are critically discussed to identify barriers to practical implementation and future directions for technological translation. Emerging opportunities in AI-assisted protein and peptide design, precise interfacial engineering, and multifunctional integration are further highlighted to guide the rational development of next-generation protein-based antimicrobial materials.",
+      "date": "2026-11-25",
+      "DOI": "10.1021/acsami.6c18067",
+      "citationKey": "huMultidimensionalProteinBasedAntimicrobial2026",
+      "shortTitle": "Multidimensional Protein-Based Antimicrobial Materials",
+      "language": "eng",
+      "libraryCatalog": "PubMed",
+      "volume": "18",
+      "pages": "63136-63165",
+      "publicationTitle": "ACS applied materials & interfaces",
+      "ISSN": "1944-8252",
+      "issue": "46",
+      "journalAbbreviation": "ACS Appl Mater Interfaces",
+      "PMID": "43019506",
+      "creators": [
+        {
+          "firstName": "Bowen",
+          "lastName": "Hu",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jiacheng",
+          "lastName": "Su",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Jian",
+          "lastName": "Zhao",
+          "creatorType": "author"
+        },
+        {
+          "firstName": "Peng",
+          "lastName": "Yang",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [
+        {
+          "tag": "amyloid-like aggregation",
+          "type": 1
+        },
+        {
+          "tag": "Animals",
+          "type": 1
+        },
+        {
+          "tag": "Anti-Bacterial Agents",
+          "type": 1
+        },
+        {
+          "tag": "Anti-Infective Agents",
+          "type": 1
+        },
+        {
+          "tag": "Bacteria",
+          "type": 1
+        },
+        {
+          "tag": "Bacterial Adhesion",
+          "type": 1
+        },
+        {
+          "tag": "bacterial anti-adhesion",
+          "type": 1
+        },
+        {
+          "tag": "bacterial killing",
+          "type": 1
+        },
+        {
+          "tag": "Humans",
+          "type": 1
+        },
+        {
+          "tag": "Hydrogels",
+          "type": 1
+        },
+        {
+          "tag": "multidimensional architectures",
+          "type": 1
+        },
+        {
+          "tag": "protein-based antimicrobial materials",
+          "type": 1
+        },
+        {
+          "tag": "Proteins",
+          "type": 1
+        }
+      ],
+      "relations": {},
+      "dateAdded": "2026-12-07T19:20:41Z",
+      "dateModified": "2026-12-07T19:21:59Z",
+      "uri": "http://zotero.org/users/local/u7AuqoU4/items/BKQFDUSY",
+      "itemID": 1,
+      "attachments": [],
+      "notes": [],
+      "autoJournalAbbreviation": "ACS Appl. Mater. Interfaces",
+      "itemKey": "BKQFDUSY",
+      "libraryID": 1,
+      "select": "zotero://select/library/items/BKQFDUSY"
+    },
+    {
+      "key": "DAAZWQB8",
+      "version": 0,
+      "itemType": "journalArticle",
+      "title": "Lesson 4: Reproducible Research",
+      "citationKey": "lahaiLesson4Reproducible",
+      "language": "en",
+      "libraryCatalog": "Zotero",
+      "creators": [
+        {
+          "firstName": "Moses",
+          "lastName": "Lahai",
+          "creatorType": "author"
+        }
+      ],
+      "tags": [],
+      "relations": {},
+      "dateAdded": "2026-12-07T19:31:33Z",
+      "dateModified": "2026-12-07T19:31:33Z",
+      "uri": "http://zotero.org/users/local/u7AuqoU4/items/DAAZWQB8",
+      "itemID": 3,
+      "attachments": [
+        {
+          "itemType": "attachment",
+          "title": "PDF",
+          "tags": [],
+          "relations": {},
+          "dateAdded": "2026-12-07T19:31:29Z",
+          "dateModified": "2026-12-07T19:31:34Z",
+          "uri": "http://zotero.org/users/local/u7AuqoU4/items/4FUIKQ67",
+          "path": "C:\\Users\\Lahai\\Zotero\\storage\\4FUIKQ67\\Lahai - Lesson 4 Reproducible Research.pdf",
+          "select": "zotero://select/library/items/4FUIKQ67"
+        }
+      ],
+      "notes": [],
+      "autoJournalAbbreviation": "",
+      "itemKey": "DAAZWQB8",
+      "libraryID": 1,
+      "select": "zotero://select/library/items/DAAZWQB8"
+    },
+    {
+      "key": "DY3XPV73",
+      "version": 0,
+      "itemType": "book",
+      "title": "Lesson 7 RMarkdown - Syntax | Data Science Workflows Course",
+      "abstractNote": "This is the course on managing and setting up workflows for data science collaboration, building data analysis pipelines and reproducible research",
+      "citationKey": "Lesson7RMarkdown",
+      "url": "https://lesmaterialen.rstudio.hu.nl/workflows-reader/rmarkdownsyntax.html#fn2",
+      "accessDate": "2026-12-07T20:13:37Z",
+      "libraryCatalog": "lesmaterialen.rstudio.hu.nl",
+      "creators": [],
+      "tags": [],
+      "relations": {},
+      "dateAdded": "2026-12-07T20:13:37Z",
+      "dateModified": "2026-12-07T20:13:37Z",
+      "uri": "http://zotero.org/users/local/u7AuqoU4/items/DY3XPV73",
+      "itemID": 4,
+      "attachments": [
+        {
+          "itemType": "attachment",
+          "title": "Snapshot",
+          "url": "https://lesmaterialen.rstudio.hu.nl/workflows-reader/rmarkdownsyntax.html#fn2",
+          "tags": [],
+          "relations": {},
+          "dateAdded": "2026-12-07T20:13:39Z",
+          "dateModified": "2026-12-07T20:13:39Z",
+          "uri": "http://zotero.org/users/local/u7AuqoU4/items/C2848DNU",
+          "path": "C:\\Users\\Lahai\\Zotero\\storage\\C2848DNU\\rmarkdownsyntax.html",
+          "select": "zotero://select/library/items/C2848DNU"
+        }
+      ],
+      "notes": [],
+      "autoJournalAbbreviation": "",
+      "itemKey": "DY3XPV73",
+      "libraryID": 1,
+      "select": "zotero://select/library/items/DY3XPV73"
+    }
+  ]
+}
